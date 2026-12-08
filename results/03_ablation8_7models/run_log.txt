@@ -1,0 +1,323 @@
+[12-04 21:37:14] installing shap==0.46.0
+[12-04 21:37:24] === ablation8 start: 8 combos x 4 stages ===
+[12-04 21:37:24] START [s1_lda_lgbm | c1_z4] healthy LOSO + training
+[12-04 21:37:54] DONE  [s1_lda_lgbm | c1_z4] healthy LOSO + training (0.5 min)
+[12-04 21:37:54] START [s1_lda_lgbm | c1_z4] stroke features
+[12-04 21:38:00] DONE  [s1_lda_lgbm | c1_z4] stroke features (0.1 min)
+[12-04 21:38:00] START [s1_lda_lgbm | c1_z4] stroke evaluation
+[12-04 21:38:20] DONE  [s1_lda_lgbm | c1_z4] stroke evaluation (0.3 min)
+[12-04 21:38:20] START [s1_lda_lgbm | c1_z4] SHAP
+[12-04 21:38:25] DONE  [s1_lda_lgbm | c1_z4] SHAP (0.1 min)
+[12-04 21:38:25] START collect results
+[12-04 21:38:25] DONE  collect results (0.0 min)
+[12-04 21:38:25] START [s1_lda_lgbm | c2_emg12] healthy LOSO + training
+[12-04 21:38:56] DONE  [s1_lda_lgbm | c2_emg12] healthy LOSO + training (0.5 min)
+[12-04 21:38:56] START [s1_lda_lgbm | c2_emg12] stroke features
+[12-04 21:39:03] DONE  [s1_lda_lgbm | c2_emg12] stroke features (0.1 min)
+[12-04 21:39:03] START [s1_lda_lgbm | c2_emg12] stroke evaluation
+[12-04 21:39:22] DONE  [s1_lda_lgbm | c2_emg12] stroke evaluation (0.3 min)
+[12-04 21:39:22] START [s1_lda_lgbm | c2_emg12] SHAP
+[12-04 21:39:25] DONE  [s1_lda_lgbm | c2_emg12] SHAP (0.1 min)
+[12-04 21:39:25] START collect results
+[12-04 21:39:25] DONE  collect results (0.0 min)
+[12-04 21:39:25] START [s1_lda_lgbm | c3_base11] healthy LOSO + training
+[12-04 21:39:56] DONE  [s1_lda_lgbm | c3_base11] healthy LOSO + training (0.5 min)
+[12-04 21:39:56] START [s1_lda_lgbm | c3_base11] stroke features
+[12-04 21:40:02] DONE  [s1_lda_lgbm | c3_base11] stroke features (0.1 min)
+[12-04 21:40:02] START [s1_lda_lgbm | c3_base11] stroke evaluation
+[12-04 21:40:21] DONE  [s1_lda_lgbm | c3_base11] stroke evaluation (0.3 min)
+[12-04 21:40:21] START [s1_lda_lgbm | c3_base11] SHAP
+[12-04 21:40:24] DONE  [s1_lda_lgbm | c3_base11] SHAP (0.1 min)
+[12-04 21:40:24] START collect results
+[12-04 21:40:25] DONE  collect results (0.0 min)
+[12-04 21:40:25] START [s1_lda_lgbm | c4_base_nkpr14] healthy LOSO + training
+[12-04 21:40:57] DONE  [s1_lda_lgbm | c4_base_nkpr14] healthy LOSO + training (0.5 min)
+[12-04 21:40:57] START [s1_lda_lgbm | c4_base_nkpr14] stroke features
+[12-04 21:41:03] DONE  [s1_lda_lgbm | c4_base_nkpr14] stroke features (0.1 min)
+[12-04 21:41:03] START [s1_lda_lgbm | c4_base_nkpr14] stroke evaluation
+[12-04 21:41:22] DONE  [s1_lda_lgbm | c4_base_nkpr14] stroke evaluation (0.3 min)
+[12-04 21:41:22] START [s1_lda_lgbm | c4_base_nkpr14] SHAP
+[12-04 21:41:26] DONE  [s1_lda_lgbm | c4_base_nkpr14] SHAP (0.1 min)
+[12-04 21:41:26] START collect results
+[12-04 21:41:26] DONE  collect results (0.0 min)
+[12-04 21:41:26] START [s1_lda_lgbm | c5_base_ppts16] healthy LOSO + training
+[12-04 21:41:59] DONE  [s1_lda_lgbm | c5_base_ppts16] healthy LOSO + training (0.5 min)
+[12-04 21:41:59] START [s1_lda_lgbm | c5_base_ppts16] stroke features
+[12-04 21:42:05] DONE  [s1_lda_lgbm | c5_base_ppts16] stroke features (0.1 min)
+[12-04 21:42:05] START [s1_lda_lgbm | c5_base_ppts16] stroke evaluation
+[12-04 21:42:24] DONE  [s1_lda_lgbm | c5_base_ppts16] stroke evaluation (0.3 min)
+[12-04 21:42:24] START [s1_lda_lgbm | c5_base_ppts16] SHAP
+[12-04 21:42:27] DONE  [s1_lda_lgbm | c5_base_ppts16] SHAP (0.1 min)
+[12-04 21:42:27] START collect results
+[12-04 21:42:28] DONE  collect results (0.0 min)
+[12-04 21:42:28] START [s1_lda_lgbm | c6_base_nst16] healthy LOSO + training
+[12-04 21:43:00] DONE  [s1_lda_lgbm | c6_base_nst16] healthy LOSO + training (0.5 min)
+[12-04 21:43:00] START [s1_lda_lgbm | c6_base_nst16] stroke features
+[12-04 21:43:06] DONE  [s1_lda_lgbm | c6_base_nst16] stroke features (0.1 min)
+[12-04 21:43:06] START [s1_lda_lgbm | c6_base_nst16] stroke evaluation
+[12-04 21:43:25] DONE  [s1_lda_lgbm | c6_base_nst16] stroke evaluation (0.3 min)
+[12-04 21:43:25] START [s1_lda_lgbm | c6_base_nst16] SHAP
+[12-04 21:43:29] DONE  [s1_lda_lgbm | c6_base_nst16] SHAP (0.1 min)
+[12-04 21:43:29] START collect results
+[12-04 21:43:29] DONE  collect results (0.0 min)
+[12-04 21:43:29] START [s1_lda_lgbm | c7_z_fusion12] healthy LOSO + training
+[12-04 21:44:00] DONE  [s1_lda_lgbm | c7_z_fusion12] healthy LOSO + training (0.5 min)
+[12-04 21:44:00] START [s1_lda_lgbm | c7_z_fusion12] stroke features
+[12-04 21:44:06] DONE  [s1_lda_lgbm | c7_z_fusion12] stroke features (0.1 min)
+[12-04 21:44:06] START [s1_lda_lgbm | c7_z_fusion12] stroke evaluation
+[12-04 21:44:25] DONE  [s1_lda_lgbm | c7_z_fusion12] stroke evaluation (0.3 min)
+[12-04 21:44:25] START [s1_lda_lgbm | c7_z_fusion12] SHAP
+[12-04 21:44:28] DONE  [s1_lda_lgbm | c7_z_fusion12] SHAP (0.1 min)
+[12-04 21:44:28] START collect results
+[12-04 21:44:28] DONE  collect results (0.0 min)
+[12-04 21:44:28] START [s1_lda_lgbm | c8_full24] healthy LOSO + training
+[12-04 21:45:02] DONE  [s1_lda_lgbm | c8_full24] healthy LOSO + training (0.6 min)
+[12-04 21:45:02] START [s1_lda_lgbm | c8_full24] stroke features
+[12-04 21:45:08] DONE  [s1_lda_lgbm | c8_full24] stroke features (0.1 min)
+[12-04 21:45:08] START [s1_lda_lgbm | c8_full24] stroke evaluation
+[12-04 21:45:27] DONE  [s1_lda_lgbm | c8_full24] stroke evaluation (0.3 min)
+[12-04 21:45:27] START [s1_lda_lgbm | c8_full24] SHAP
+[12-04 21:45:31] DONE  [s1_lda_lgbm | c8_full24] SHAP (0.1 min)
+[12-04 21:45:31] START collect results
+[12-04 21:45:31] DONE  collect results (0.0 min)
+[12-04 21:45:31] START [s2_tabpack | c1_z4] healthy LOSO + training
+[12-04 22:37:01] DONE  [s2_tabpack | c1_z4] healthy LOSO + training (51.5 min)
+[12-04 22:37:01] START [s2_tabpack | c1_z4] stroke features
+[12-04 22:37:07] DONE  [s2_tabpack | c1_z4] stroke features (0.1 min)
+[12-04 22:37:07] START [s2_tabpack | c1_z4] stroke evaluation
+[12-04 22:37:22] DONE  [s2_tabpack | c1_z4] stroke evaluation (0.2 min)
+[12-04 22:37:22] START [s2_tabpack | c1_z4] SHAP
+[12-04 22:37:32] DONE  [s2_tabpack | c1_z4] SHAP (0.2 min)
+[12-04 22:37:32] START collect results
+[12-04 22:37:32] DONE  collect results (0.0 min)
+[12-04 22:37:32] START [s2_tabpack | c2_emg12] healthy LOSO + training
+[12-04 23:42:08] DONE  [s2_tabpack | c2_emg12] healthy LOSO + training (64.6 min)
+[12-04 23:42:08] START [s2_tabpack | c2_emg12] stroke features
+[12-04 23:42:15] DONE  [s2_tabpack | c2_emg12] stroke features (0.1 min)
+[12-04 23:42:15] START [s2_tabpack | c2_emg12] stroke evaluation
+[12-04 23:42:30] DONE  [s2_tabpack | c2_emg12] stroke evaluation (0.3 min)
+[12-04 23:42:30] START [s2_tabpack | c2_emg12] SHAP
+[12-04 23:42:41] DONE  [s2_tabpack | c2_emg12] SHAP (0.2 min)
+[12-04 23:42:41] START collect results
+[12-04 23:42:42] DONE  collect results (0.0 min)
+[12-04 23:42:42] START [s2_tabpack | c3_base11] healthy LOSO + training
+[12-05 00:38:10] DONE  [s2_tabpack | c3_base11] healthy LOSO + training (55.5 min)
+[12-05 00:38:10] START [s2_tabpack | c3_base11] stroke features
+[12-05 00:38:16] DONE  [s2_tabpack | c3_base11] stroke features (0.1 min)
+[12-05 00:38:16] START [s2_tabpack | c3_base11] stroke evaluation
+[12-05 00:38:32] DONE  [s2_tabpack | c3_base11] stroke evaluation (0.3 min)
+[12-05 00:38:32] START [s2_tabpack | c3_base11] SHAP
+[12-05 00:38:42] DONE  [s2_tabpack | c3_base11] SHAP (0.2 min)
+[12-05 00:38:42] START collect results
+[12-05 00:38:43] DONE  collect results (0.0 min)
+[12-05 00:38:43] START [s2_tabpack | c4_base_nkpr14] healthy LOSO + training
+[12-05 01:46:00] DONE  [s2_tabpack | c4_base_nkpr14] healthy LOSO + training (67.3 min)
+[12-05 01:46:00] START [s2_tabpack | c4_base_nkpr14] stroke features
+[12-05 01:46:06] DONE  [s2_tabpack | c4_base_nkpr14] stroke features (0.1 min)
+[12-05 01:46:06] START [s2_tabpack | c4_base_nkpr14] stroke evaluation
+[12-05 01:46:22] DONE  [s2_tabpack | c4_base_nkpr14] stroke evaluation (0.3 min)
+[12-05 01:46:22] START [s2_tabpack | c4_base_nkpr14] SHAP
+[12-05 01:46:33] DONE  [s2_tabpack | c4_base_nkpr14] SHAP (0.2 min)
+[12-05 01:46:33] START collect results
+[12-05 01:46:34] DONE  collect results (0.0 min)
+[12-05 01:46:34] START [s2_tabpack | c5_base_ppts16] healthy LOSO + training
+[12-05 03:08:55] DONE  [s2_tabpack | c5_base_ppts16] healthy LOSO + training (82.4 min)
+[12-05 03:08:55] START [s2_tabpack | c5_base_ppts16] stroke features
+[12-05 03:09:01] DONE  [s2_tabpack | c5_base_ppts16] stroke features (0.1 min)
+[12-05 03:09:01] START [s2_tabpack | c5_base_ppts16] stroke evaluation
+[12-05 03:09:17] DONE  [s2_tabpack | c5_base_ppts16] stroke evaluation (0.3 min)
+[12-05 03:09:17] START [s2_tabpack | c5_base_ppts16] SHAP
+[12-05 03:09:27] DONE  [s2_tabpack | c5_base_ppts16] SHAP (0.2 min)
+[12-05 03:09:27] START collect results
+[12-05 03:09:28] DONE  collect results (0.0 min)
+[12-05 03:09:28] START [s2_tabpack | c6_base_nst16] healthy LOSO + training
+[12-05 04:09:08] DONE  [s2_tabpack | c6_base_nst16] healthy LOSO + training (59.7 min)
+[12-05 04:09:08] START [s2_tabpack | c6_base_nst16] stroke features
+[12-05 04:09:15] DONE  [s2_tabpack | c6_base_nst16] stroke features (0.1 min)
+[12-05 04:09:15] START [s2_tabpack | c6_base_nst16] stroke evaluation
+[12-05 04:09:31] DONE  [s2_tabpack | c6_base_nst16] stroke evaluation (0.3 min)
+[12-05 04:09:31] START [s2_tabpack | c6_base_nst16] SHAP
+[12-05 04:09:41] DONE  [s2_tabpack | c6_base_nst16] SHAP (0.2 min)
+[12-05 04:09:41] START collect results
+[12-05 04:09:41] DONE  collect results (0.0 min)
+[12-05 04:09:41] START [s2_tabpack | c7_z_fusion12] healthy LOSO + training
+[12-05 05:21:32] DONE  [s2_tabpack | c7_z_fusion12] healthy LOSO + training (71.8 min)
+[12-05 05:21:32] START [s2_tabpack | c7_z_fusion12] stroke features
+[12-05 05:21:39] DONE  [s2_tabpack | c7_z_fusion12] stroke features (0.1 min)
+[12-05 05:21:39] START [s2_tabpack | c7_z_fusion12] stroke evaluation
+[12-05 05:21:55] DONE  [s2_tabpack | c7_z_fusion12] stroke evaluation (0.3 min)
+[12-05 05:21:55] START [s2_tabpack | c7_z_fusion12] SHAP
+[12-05 05:22:05] DONE  [s2_tabpack | c7_z_fusion12] SHAP (0.2 min)
+[12-05 05:22:05] START collect results
+[12-05 05:22:06] DONE  collect results (0.0 min)
+[12-05 05:22:06] START [s2_tabpack | c8_full24] healthy LOSO + training
+[12-05 06:35:10] DONE  [s2_tabpack | c8_full24] healthy LOSO + training (73.1 min)
+[12-05 06:35:10] START [s2_tabpack | c8_full24] stroke features
+[12-05 06:35:19] DONE  [s2_tabpack | c8_full24] stroke features (0.2 min)
+[12-05 06:35:19] START [s2_tabpack | c8_full24] stroke evaluation
+[12-05 06:35:35] DONE  [s2_tabpack | c8_full24] stroke evaluation (0.3 min)
+[12-05 06:35:35] START [s2_tabpack | c8_full24] SHAP
+[12-05 06:35:48] DONE  [s2_tabpack | c8_full24] SHAP (0.2 min)
+[12-05 06:35:48] START collect results
+[12-05 06:35:49] DONE  collect results (0.0 min)
+[12-05 06:35:49] START [s3_tabm_edl | c1_z4] healthy LOSO + training
+[12-05 07:02:16] DONE  [s3_tabm_edl | c1_z4] healthy LOSO + training (26.5 min)
+[12-05 07:02:16] START [s3_tabm_edl | c1_z4] stroke features
+[12-05 07:02:23] DONE  [s3_tabm_edl | c1_z4] stroke features (0.1 min)
+[12-05 07:02:23] START [s3_tabm_edl | c1_z4] stroke evaluation
+[12-05 07:02:44] DONE  [s3_tabm_edl | c1_z4] stroke evaluation (0.4 min)
+[12-05 07:02:44] START [s3_tabm_edl | c1_z4] SHAP
+[12-05 07:02:55] DONE  [s3_tabm_edl | c1_z4] SHAP (0.2 min)
+[12-05 07:02:55] START collect results
+[12-05 07:02:56] DONE  collect results (0.0 min)
+[12-05 07:02:56] START [s3_tabm_edl | c2_emg12] healthy LOSO + training
+[12-05 07:29:57] DONE  [s3_tabm_edl | c2_emg12] healthy LOSO + training (27.0 min)
+[12-05 07:29:57] START [s3_tabm_edl | c2_emg12] stroke features
+[12-05 07:30:04] DONE  [s3_tabm_edl | c2_emg12] stroke features (0.1 min)
+[12-05 07:30:04] START [s3_tabm_edl | c2_emg12] stroke evaluation
+[12-05 07:30:25] DONE  [s3_tabm_edl | c2_emg12] stroke evaluation (0.4 min)
+[12-05 07:30:25] START [s3_tabm_edl | c2_emg12] SHAP
+[12-05 07:30:37] DONE  [s3_tabm_edl | c2_emg12] SHAP (0.2 min)
+[12-05 07:30:37] START collect results
+[12-05 07:30:37] DONE  collect results (0.0 min)
+[12-05 07:30:37] START [s3_tabm_edl | c3_base11] healthy LOSO + training
+[12-05 07:57:32] DONE  [s3_tabm_edl | c3_base11] healthy LOSO + training (26.9 min)
+[12-05 07:57:32] START [s3_tabm_edl | c3_base11] stroke features
+[12-05 07:57:39] DONE  [s3_tabm_edl | c3_base11] stroke features (0.1 min)
+[12-05 07:57:39] START [s3_tabm_edl | c3_base11] stroke evaluation
+[12-05 07:58:01] DONE  [s3_tabm_edl | c3_base11] stroke evaluation (0.4 min)
+[12-05 07:58:01] START [s3_tabm_edl | c3_base11] SHAP
+[12-05 07:58:12] DONE  [s3_tabm_edl | c3_base11] SHAP (0.2 min)
+[12-05 07:58:12] START collect results
+[12-05 07:58:13] DONE  collect results (0.0 min)
+[12-05 07:58:13] START [s3_tabm_edl | c4_base_nkpr14] healthy LOSO + training
+[12-05 08:25:09] DONE  [s3_tabm_edl | c4_base_nkpr14] healthy LOSO + training (26.9 min)
+[12-05 08:25:09] START [s3_tabm_edl | c4_base_nkpr14] stroke features
+[12-05 08:25:16] DONE  [s3_tabm_edl | c4_base_nkpr14] stroke features (0.1 min)
+[12-05 08:25:16] START [s3_tabm_edl | c4_base_nkpr14] stroke evaluation
+[12-05 08:25:38] DONE  [s3_tabm_edl | c4_base_nkpr14] stroke evaluation (0.4 min)
+[12-05 08:25:38] START [s3_tabm_edl | c4_base_nkpr14] SHAP
+[12-05 08:25:50] DONE  [s3_tabm_edl | c4_base_nkpr14] SHAP (0.2 min)
+[12-05 08:25:50] START collect results
+[12-05 08:25:50] DONE  collect results (0.0 min)
+[12-05 08:25:50] START [s3_tabm_edl | c5_base_ppts16] healthy LOSO + training
+[12-05 08:53:19] DONE  [s3_tabm_edl | c5_base_ppts16] healthy LOSO + training (27.5 min)
+[12-05 08:53:19] START [s3_tabm_edl | c5_base_ppts16] stroke features
+[12-05 08:53:25] DONE  [s3_tabm_edl | c5_base_ppts16] stroke features (0.1 min)
+[12-05 08:53:25] START [s3_tabm_edl | c5_base_ppts16] stroke evaluation
+[12-05 08:53:47] DONE  [s3_tabm_edl | c5_base_ppts16] stroke evaluation (0.4 min)
+[12-05 08:53:47] START [s3_tabm_edl | c5_base_ppts16] SHAP
+[12-05 08:53:59] DONE  [s3_tabm_edl | c5_base_ppts16] SHAP (0.2 min)
+[12-05 08:53:59] START collect results
+[12-05 08:54:00] DONE  collect results (0.0 min)
+[12-05 08:54:00] START [s3_tabm_edl | c6_base_nst16] healthy LOSO + training
+[12-05 09:21:21] DONE  [s3_tabm_edl | c6_base_nst16] healthy LOSO + training (27.4 min)
+[12-05 09:21:21] START [s3_tabm_edl | c6_base_nst16] stroke features
+[12-05 09:21:28] DONE  [s3_tabm_edl | c6_base_nst16] stroke features (0.1 min)
+[12-05 09:21:28] START [s3_tabm_edl | c6_base_nst16] stroke evaluation
+[12-05 09:21:49] DONE  [s3_tabm_edl | c6_base_nst16] stroke evaluation (0.4 min)
+[12-05 09:21:49] START [s3_tabm_edl | c6_base_nst16] SHAP
+[12-05 09:22:02] DONE  [s3_tabm_edl | c6_base_nst16] SHAP (0.2 min)
+[12-05 09:22:02] START collect results
+[12-05 09:22:02] DONE  collect results (0.0 min)
+[12-05 09:22:02] START [s3_tabm_edl | c7_z_fusion12] healthy LOSO + training
+[12-05 09:48:55] DONE  [s3_tabm_edl | c7_z_fusion12] healthy LOSO + training (26.9 min)
+[12-05 09:48:55] START [s3_tabm_edl | c7_z_fusion12] stroke features
+[12-05 09:49:02] DONE  [s3_tabm_edl | c7_z_fusion12] stroke features (0.1 min)
+[12-05 09:49:02] START [s3_tabm_edl | c7_z_fusion12] stroke evaluation
+[12-05 09:49:23] DONE  [s3_tabm_edl | c7_z_fusion12] stroke evaluation (0.4 min)
+[12-05 09:49:23] START [s3_tabm_edl | c7_z_fusion12] SHAP
+[12-05 09:49:35] DONE  [s3_tabm_edl | c7_z_fusion12] SHAP (0.2 min)
+[12-05 09:49:35] START collect results
+[12-05 09:49:35] DONE  collect results (0.0 min)
+[12-05 09:49:35] START [s3_tabm_edl | c8_full24] healthy LOSO + training
+[12-05 10:17:22] DONE  [s3_tabm_edl | c8_full24] healthy LOSO + training (27.8 min)
+[12-05 10:17:22] START [s3_tabm_edl | c8_full24] stroke features
+[12-05 10:17:28] DONE  [s3_tabm_edl | c8_full24] stroke features (0.1 min)
+[12-05 10:17:28] START [s3_tabm_edl | c8_full24] stroke evaluation
+[12-05 10:17:50] DONE  [s3_tabm_edl | c8_full24] stroke evaluation (0.4 min)
+[12-05 10:17:50] START [s3_tabm_edl | c8_full24] SHAP
+[12-05 10:18:04] DONE  [s3_tabm_edl | c8_full24] SHAP (0.2 min)
+[12-05 10:18:04] START collect results
+[12-05 10:18:05] DONE  collect results (0.0 min)
+[12-05 10:18:05] START [s4_lr_svm | c1_z4] healthy LOSO + training
+[12-05 10:35:41] DONE  [s4_lr_svm | c1_z4] healthy LOSO + training (17.6 min)
+[12-05 10:35:41] START [s4_lr_svm | c1_z4] stroke features
+[12-05 10:35:48] DONE  [s4_lr_svm | c1_z4] stroke features (0.1 min)
+[12-05 10:35:48] START [s4_lr_svm | c1_z4] stroke evaluation
+[12-05 10:36:15] DONE  [s4_lr_svm | c1_z4] stroke evaluation (0.5 min)
+[12-05 10:36:15] START [s4_lr_svm | c1_z4] SHAP
+[12-05 10:43:05] DONE  [s4_lr_svm | c1_z4] SHAP (6.8 min)
+[12-05 10:43:05] START collect results
+[12-05 10:43:06] DONE  collect results (0.0 min)
+[12-05 10:43:06] START [s4_lr_svm | c2_emg12] healthy LOSO + training
+[12-05 11:06:52] DONE  [s4_lr_svm | c2_emg12] healthy LOSO + training (23.8 min)
+[12-05 11:06:52] START [s4_lr_svm | c2_emg12] stroke features
+[12-05 11:06:59] DONE  [s4_lr_svm | c2_emg12] stroke features (0.1 min)
+[12-05 11:06:59] START [s4_lr_svm | c2_emg12] stroke evaluation
+[12-05 11:07:28] DONE  [s4_lr_svm | c2_emg12] stroke evaluation (0.5 min)
+[12-05 11:07:28] START [s4_lr_svm | c2_emg12] SHAP
+[12-05 11:28:27] DONE  [s4_lr_svm | c2_emg12] SHAP (21.0 min)
+[12-05 11:28:27] START collect results
+[12-05 11:28:28] DONE  collect results (0.0 min)
+[12-05 11:28:28] START [s4_lr_svm | c3_base11] healthy LOSO + training
+[12-05 11:47:46] DONE  [s4_lr_svm | c3_base11] healthy LOSO + training (19.3 min)
+[12-05 11:47:46] START [s4_lr_svm | c3_base11] stroke features
+[12-05 11:47:53] DONE  [s4_lr_svm | c3_base11] stroke features (0.1 min)
+[12-05 11:47:53] START [s4_lr_svm | c3_base11] stroke evaluation
+[12-05 11:48:20] DONE  [s4_lr_svm | c3_base11] stroke evaluation (0.4 min)
+[12-05 11:48:20] START [s4_lr_svm | c3_base11] SHAP
+[12-05 12:05:20] DONE  [s4_lr_svm | c3_base11] SHAP (17.0 min)
+[12-05 12:05:20] START collect results
+[12-05 12:05:21] DONE  collect results (0.0 min)
+[12-05 12:05:21] START [s4_lr_svm | c4_base_nkpr14] healthy LOSO + training
+[12-05 12:21:23] DONE  [s4_lr_svm | c4_base_nkpr14] healthy LOSO + training (16.0 min)
+[12-05 12:21:23] START [s4_lr_svm | c4_base_nkpr14] stroke features
+[12-05 12:21:30] DONE  [s4_lr_svm | c4_base_nkpr14] stroke features (0.1 min)
+[12-05 12:21:30] START [s4_lr_svm | c4_base_nkpr14] stroke evaluation
+[12-05 12:21:55] DONE  [s4_lr_svm | c4_base_nkpr14] stroke evaluation (0.4 min)
+[12-05 12:21:55] START [s4_lr_svm | c4_base_nkpr14] SHAP
+[12-05 12:37:59] DONE  [s4_lr_svm | c4_base_nkpr14] SHAP (16.1 min)
+[12-05 12:37:59] START collect results
+[12-05 12:38:00] DONE  collect results (0.0 min)
+[12-05 12:38:00] START [s4_lr_svm | c5_base_ppts16] healthy LOSO + training
+[12-05 12:57:39] DONE  [s4_lr_svm | c5_base_ppts16] healthy LOSO + training (19.7 min)
+[12-05 12:57:39] START [s4_lr_svm | c5_base_ppts16] stroke features
+[12-05 12:57:46] DONE  [s4_lr_svm | c5_base_ppts16] stroke features (0.1 min)
+[12-05 12:57:46] START [s4_lr_svm | c5_base_ppts16] stroke evaluation
+[12-05 12:58:15] DONE  [s4_lr_svm | c5_base_ppts16] stroke evaluation (0.5 min)
+[12-05 12:58:15] START [s4_lr_svm | c5_base_ppts16] SHAP
+[12-05 13:25:07] DONE  [s4_lr_svm | c5_base_ppts16] SHAP (26.9 min)
+[12-05 13:25:07] START collect results
+[12-05 13:25:08] DONE  collect results (0.0 min)
+[12-05 13:25:08] START [s4_lr_svm | c6_base_nst16] healthy LOSO + training
+[12-05 13:46:03] DONE  [s4_lr_svm | c6_base_nst16] healthy LOSO + training (20.9 min)
+[12-05 13:46:03] START [s4_lr_svm | c6_base_nst16] stroke features
+[12-05 13:46:10] DONE  [s4_lr_svm | c6_base_nst16] stroke features (0.1 min)
+[12-05 13:46:10] START [s4_lr_svm | c6_base_nst16] stroke evaluation
+[12-05 13:46:39] DONE  [s4_lr_svm | c6_base_nst16] stroke evaluation (0.5 min)
+[12-05 13:46:39] START [s4_lr_svm | c6_base_nst16] SHAP
+[12-05 14:15:55] DONE  [s4_lr_svm | c6_base_nst16] SHAP (29.3 min)
+[12-05 14:15:55] START collect results
+[12-05 14:15:57] DONE  collect results (0.0 min)
+[12-05 14:15:57] START [s4_lr_svm | c7_z_fusion12] healthy LOSO + training
+[12-05 14:30:55] DONE  [s4_lr_svm | c7_z_fusion12] healthy LOSO + training (15.0 min)
+[12-05 14:30:55] START [s4_lr_svm | c7_z_fusion12] stroke features
+[12-05 14:31:04] DONE  [s4_lr_svm | c7_z_fusion12] stroke features (0.2 min)
+[12-05 14:31:04] START [s4_lr_svm | c7_z_fusion12] stroke evaluation
+[12-05 14:31:30] DONE  [s4_lr_svm | c7_z_fusion12] stroke evaluation (0.4 min)
+[12-05 14:31:30] START [s4_lr_svm | c7_z_fusion12] SHAP
+[12-05 14:45:28] DONE  [s4_lr_svm | c7_z_fusion12] SHAP (14.0 min)
+[12-05 14:45:28] START collect results
+[12-05 14:45:29] DONE  collect results (0.0 min)
+[12-05 14:45:29] START [s4_lr_svm | c8_full24] healthy LOSO + training
+[12-05 15:03:57] DONE  [s4_lr_svm | c8_full24] healthy LOSO + training (18.5 min)
+[12-05 15:03:57] START [s4_lr_svm | c8_full24] stroke features
+[12-05 15:04:04] DONE  [s4_lr_svm | c8_full24] stroke features (0.1 min)
+[12-05 15:04:04] START [s4_lr_svm | c8_full24] stroke evaluation
+[12-05 15:04:33] DONE  [s4_lr_svm | c8_full24] stroke evaluation (0.5 min)
+[12-05 15:04:33] START [s4_lr_svm | c8_full24] SHAP
+[12-05 15:40:22] DONE  [s4_lr_svm | c8_full24] SHAP (35.8 min)
+[12-05 15:40:22] START collect results
+[12-05 15:40:23] DONE  collect results (0.0 min)
+[12-05 15:40:23] === ablation8 ALL DONE ===
