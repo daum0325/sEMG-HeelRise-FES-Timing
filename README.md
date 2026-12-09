@@ -216,3 +216,4 @@ FES_FEATURE_SET=c4_base_nkpr14 python training_healthy.py --root healthy_feature
 - HR 기준 오프라인 평가이며, 실제 실시간 자극 검증은 아닙니다.
 - 결과는 고정 시드로 한 번 실행한 값입니다. LDA·LR·SVM·LightGBM은 재실행 시 동일하고, 신경망 계열(TabPack·TabM·EDL-MLP)과 Permutation SHAP은 소수점 수준에서 달라질 수 있습니다.
 - 원본 코드: 김준영 ([jun0604/medical_ai_lecture](https://github.com/jun0604/medical_ai_lecture)). 특징 조합 선택, 추가 특징, Ablation, SHAP, Windows 수정: 강태우.
+
